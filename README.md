@@ -7,3 +7,6 @@ Current folder types are:
 - Images
 
 I made this tool to test my Lua skills.
+
+Example:
+<img width="1475" height="92" alt="imagen" src="https://github.com/user-attachments/assets/2af0b116-0c5a-490e-a3b8-e745d0312cd8" />
