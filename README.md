@@ -6,4 +6,4 @@ Current folder types are:
 - Installers
 - Images
 
-  I made this tool to test my Lua skills.
+I made this tool to test my Lua skills.
